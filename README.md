@@ -1,7 +1,6 @@
 #  Developer Resources & Cheat Sheets
 
 A collection of quick-reference cheat sheets, notes, and snippets that I use in my day-to-day development.  
-Maintained as part of my [portfolio resources](https://your-portfolio-link.com).
 
 ---
 

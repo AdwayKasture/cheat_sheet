@@ -27,19 +27,26 @@ mix test --exclude slow
 ```
 ---
 
-## Tagging tests
+# Tagging tests
 
-# tagging individual tests 
+### tagging individual tests 
 
-```ex 
+```ex
 
   @tag :focus
   test "this will run only with --only focus" do
     assert 1 + 1 == 2
   end
+
+  # tests marked with skip are skipped in mix test
+  @tag :skip
+  test "this will run only with --only focus" do
+    assert 1 + 1 == 2
+  end
+
 ```
 
-# tagging group of tests
+### tagging group of tests
 ```ex 
 describe "math operations" do
   @describetag math: true
@@ -54,7 +61,7 @@ describe "math operations" do
 end
 ```
 
-# tagging module
+### tagging module
 ```ex 
 defmodule MyApp.ExampleTest do
   use ExUnit.Case, async: true, tags: [api: true]
@@ -67,6 +74,4 @@ end
 ```
 
 ---
-
-
 
